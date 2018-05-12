@@ -1,2 +1,11 @@
 Welcome to the Learning-based-Power-Allocation-Strategy-in-Small-Cell-Network wiki!
-This repository is for the EEC289Q 2018 Spring Quarter final project. 
+This repository is for the EEC289Q 2018 Spring Quarter final project. The content of our project includes:
+* data pre-processing
+* feature selection
+* learning algorithm 
+* Gibbs based optimization
+* conclusion
+
+# Data Pre-processing
+
+# 
