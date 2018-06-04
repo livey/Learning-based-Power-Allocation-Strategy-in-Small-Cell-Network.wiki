@@ -30,7 +30,7 @@ Index |Features
 7 |Power, TimeAveLoad, TimeAveUser, Neighbor Power*5
 8 |Power, Load, Users, Neighbor Power*5,AveLoad,AveUser
 
-
+We manually select the features instead of using some feature selection algorithms is because those features have explicit meaning. 
 
 # Learning throughput of the base station
 
