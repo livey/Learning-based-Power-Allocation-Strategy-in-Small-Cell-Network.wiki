@@ -64,8 +64,11 @@ where the optimization variable is the pilot power over all the base stations an
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\max_{p_i}&space;\hat&space;f_i(p_i,\mathbf&space;U_i,\mathbf&space;L_i)&space;&plus;&space;f_{ni}(p_i,\mathbf&space;x)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\max_{p_i}&space;\hat&space;f_i(p_i,\mathbf&space;U_i,\mathbf&space;L_i)&space;&plus;&space;f_{ni}(p_i,\mathbf&space;x)" title="\max_{p_i} \hat f_i(p_i,\mathbf U_i,\mathbf L_i) + f_{ni}(p_i,\mathbf x)" /></a> 
 
-where the function f_{ni} means the neighboring base station which are also functions of pi. We compare our method with online Q-learning. 
+where the function f_{ni} means the neighboring base stations which are also functions of pi. We compare our method with online Q-learning. 
 
 ![](https://github.com/livey/Learning-based-Power-Allocation-Strategy-in-Small-Cell-Network/blob/master/mis/figure_Q_M.png)
 
 The result indicates our algorithm is better.  
+
+# Summary
+We use the machine learning algorithm to solve the small cell network optimization problem. By selecting the most important features, we reduce the dimension of features and thus increase the computing speed. We also use neuron network to approximat the function from the base station parameters to base stationg throughput. Finally, we use coordinate descent algorithm to solve the joint optimization problem. Our results indicate our algorithm is better than the Q learning. 
