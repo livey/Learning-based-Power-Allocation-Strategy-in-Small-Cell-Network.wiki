@@ -56,4 +56,12 @@ In this part, we are going to learn the function from base station features to b
 From those figures, we see the neuron network gives the best results. Thus, we use neuron network as the function approximation. 
 
 # Optimization 
+In this part, we are going to solve the total throughput optimization problem. The total throughput is defined as the sum of all the base station throughput. So, our optimization problem is:
 
+<a href="https://www.codecogs.com/eqnedit.php?latex=\max_{p_1,p_2,\cdots,p_n}&space;\sum_{i=1}^n&space;\hat&space;f_i(p_i,\mathbf&space;U_i,\mathbf&space;L_i)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\max_{p_1,p_2,\cdots,p_n}&space;\sum_{i=1}^n&space;\hat&space;f_i(p_i,\mathbf&space;U_i,\mathbf&space;L_i)" title="\max_{p_1,p_2,\cdots,p_n} \sum_{i=1}^n \hat f_i(p_i,\mathbf U_i,\mathbf L_i)" /></a>
+
+where the optimization variable is the pilot power over all the base stations and U is its own parameters and L is the parameters from its neighboring cell. Remember pi not only appears in fi but also in its neighboring fj. So, this optimization problem is very difficult. Here we resort to the coordinate descent algorithm. It means in each step, for base station i, we adjust its base station pilot power while fixing other base stations' pilot power. So, in step t, we solve this simple optimization problem:
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\max_{p_i}&space;\hat&space;f_i(p_i,\mathbf&space;U_i,\mathbf&space;L_i)&space;&plus;&space;f_{ni}(p_i,\mathbf&space;x)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\max_{p_i}&space;\hat&space;f_i(p_i,\mathbf&space;U_i,\mathbf&space;L_i)&space;&plus;&space;f_{ni}(p_i,\mathbf&space;x)" title="\max_{p_i} \hat f_i(p_i,\mathbf U_i,\mathbf L_i) + f_{ni}(p_i,\mathbf x)" /></a> 
+
+where the function f_{ni} means the neighboring base station which are also functions of pi. 
