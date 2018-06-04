@@ -30,7 +30,9 @@ Index |Features
 7 | Power, TimeAveLoad, TimeAveUser, Neighbor Power*5
 8 | Power, Load, Users, Neighbor Power*5, AveLoad, AveUser
 
-We manually select the features instead of using some feature selection algorithms is because those features have explicit meaning. We use neuron networks to use features fit the throughput. We use two metrics to evaluate the result. First the $$R$$ value defined as $$R(y,\hat y) = 1-\frac{\sum(y_i-\hat y)^2}{y_i-\bar y}$$
+We manually select the features instead of using some feature selection algorithms is because those features have explicit meaning. We use neuron networks to use features fit the throughput. We use two metrics to evaluate the result. First the R value defined as 
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=R(y,\hat&space;y)&space;=&space;1-\frac{\sum&space;(y_i-\hat&space;y)^2}{\sum&space;(y_i-\bar&space;y)^2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?R(y,\hat&space;y)&space;=&space;1-\frac{\sum&space;(y_i-\hat&space;y)^2}{\sum&space;(y_i-\bar&space;y)^2}" title="R(y,\hat y) = 1-\frac{\sum (y_i-\hat y)^2}{\sum (y_i-\bar y)^2}" /></a>
 
 # Learning throughput of the base station
 
