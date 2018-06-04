@@ -45,6 +45,15 @@ It simply measures the square error between the estimation and the true value. T
 
 ![](https://github.com/livey/Learning-based-Power-Allocation-Strategy-in-Small-Cell-Network/blob/master/mis/Feature_MSE.png)
 
+Finally, we choose feature set 7 as our desired features. Also, it is used in the following procedure. 
+
 # Learning throughput of the base station
+In this part, we are going to learn the function from base station features to base station throughput. We use several methods to learn this function mapping. The methods include linear regression, lasso regression, support vector machine, Bayesian ridge regression, neural network, and decision tree. We use R score and MSE to evaluate the accuracy of the methods. The following two figures show the results.
+
+![](https://github.com/livey/Learning-based-Power-Allocation-Strategy-in-Small-Cell-Network/blob/master/mis/R.png)
+![](https://github.com/livey/Learning-based-Power-Allocation-Strategy-in-Small-Cell-Network/blob/master/mis/MSE.png)
+
+From those figures, we see the neuron network gives the best results. Thus, we use neuron network as the function approximation. 
 
 # Optimization 
+
