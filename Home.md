@@ -19,15 +19,16 @@ Finally, we store the data set into CSV files for the following usage.
 In this part, we do feature selection. By reducing the dimension of input feature, we can accelerate the computation in the base station and simplify the optimization in the following steps. To select the best features, we manually selection several subsets of the features. This table shows the subsets of selected features:
 
 Index |Features
-0 |Power;
-1 |Power, TimeAveLoad, TimeAveUsers;
-2 |Power, Load, Users;
-3 |Power, Load, Users,TimeAveLoad, TimeAveUsers;
-4 |Power; Neighbor: Power*5
-5 |Power, Load, Users; Neighbor: Power*5
-6 |Power, Load, Users,TimeAveLoad, TimeAveUsers; Neighbor: Power*5,AveLoad,AveUser
-7 |Power, TimeAveLoad, TimeAveUsers; Neighbor: Power*5
-8 |Power, Load, Users; Neighbor: Power*5,AveLoad,AveUser
+---|---
+0 |Power
+1 |Power, TimeAveLoad, TimeAveUsers
+2 |Power, Load, Users
+3 |Power, Load, Users,TimeAveLoad, TimeAveUsers
+4 |Power, Neighbor Power*5
+5 |Power, Load, Users, Neighbor: Power*5
+6 |Power, Load, Users,TimeAveLoad, TimeAveUsers, Neighbor Power*5,AveLoad,AveUser
+7 |Power, TimeAveLoad, TimeAveUser, Neighbor Power*5
+8 |Power, Load, Users, Neighbor Power*5,AveLoad,AveUser
 
 
 
