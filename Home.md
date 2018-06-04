@@ -32,8 +32,18 @@ Index |Features
 
 We manually select the features instead of using some feature selection algorithms is because those features have explicit meaning. We use neuron networks to use features fit the throughput. We use two metrics to evaluate the feature set. First is the R value. It is defined as 
 
-<a href="https://www.codecogs.com/eqnedit.php?latex=R(y,\hat&space;y)&space;=&space;1-\frac{\sum&space;(y_i-\hat&space;y)^2}{\sum&space;(y_i-\bar&space;y)^2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?R(y,\hat&space;y)&space;=&space;1-\frac{\sum&space;(y_i-\hat&space;y)^2}{\sum&space;(y_i-\bar&space;y)^2}" title="R(y,\hat y) = 1-\frac{\sum (y_i-\hat y)^2}{\sum (y_i-\bar y)^2}" /></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=R(y,\hat&space;y)&space;=&space;1-\frac{\sum&space;(y_i-\hat&space;y_i)^2}{\sum&space;(y_i-\bar&space;y)^2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?R(y,\hat&space;y)&space;=&space;1-\frac{\sum&space;(y_i-\hat&space;y_i)^2}{\sum&space;(y_i-\bar&space;y)^2}" title="R(y,\hat y) = 1-\frac{\sum (y_i-\hat y_i)^2}{\sum (y_i-\bar y)^2}" /></a>
 
+It measures how close the estimation to the true value but with normalization. Here shows different feature set with different R value. 
+![](https://github.com/livey/Learning-based-Power-Allocation-Strategy-in-Small-Cell-Network/blob/master/mis/Feature.png)
+
+The second metric is the MSE. It is defined as：
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=MSE&space;=&space;\sum&space;(\hat&space;y_i&space;-&space;y_i)^2" target="_blank"><img src="https://latex.codecogs.com/gif.latex?MSE&space;=&space;\sum&space;(\hat&space;y_i&space;-&space;y_i)^2" title="MSE = \sum (\hat y_i - y_i)^2" /></a>
+
+It simply measures the square error between the estimation and the true value. The figure shows different subset along result in different mse. 
+
+![](https://github.com/livey/Learning-based-Power-Allocation-Strategy-in-Small-Cell-Network/blob/master/mis/Feature_MSE.png)
 
 # Learning throughput of the base station
 
